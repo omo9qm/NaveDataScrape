@@ -1,0 +1,66 @@
+[
+  {
+    "church": "Holy Rosary Catholic Church",
+    "url": "https://www.hrccrichmond.org/",
+    "success": true,
+    "duration": 9.41,
+    "confidence": 0.95,
+    "has_mass_times": true,
+    "has_confession_times": [
+      "Sunday 7:15 AM - 7:40 AM",
+      "Sunday 10:00 AM - 10:30 AM"
+    ],
+    "has_adoration_times": [
+      "Wednesday 9:30 AM - 12:00 PM"
+    ],
+    "found_keywords": [
+      "mass",
+      "confession",
+      "schedule"
+    ],
+    "expected_keywords": [
+      "mass",
+      "confession",
+      "schedule"
+    ],
+    "schedule_data": {
+      "mass_schedule": {
+        "sunday": [
+          "8:00 AM",
+          "11:00 AM"
+        ],
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [
+          "9:00 AM"
+        ],
+        "thursday": [],
+        "friday": [
+          "5:30 PM"
+        ],
+        "saturday": [
+          "8:00 AM"
+        ],
+        "holy_days": [],
+        "notes": "First Friday Mass at 5:30 PM, First Saturday Mass at 8:00 AM"
+      },
+      "confession_schedule": {
+        "regular_times": [
+          "Sunday 7:15 AM - 7:40 AM",
+          "Sunday 10:00 AM - 10:30 AM"
+        ],
+        "by_appointment": true,
+        "notes": "Confessions available by appointment outside regular times"
+      },
+      "adoration_schedule": {
+        "regular_times": [
+          "Wednesday 9:30 AM - 12:00 PM"
+        ],
+        "perpetual": false,
+        "notes": "Eucharistic Adoration follows Wednesday Daily Mass until noon"
+      },
+      "confidence_score": 0.95,
+      "extraction_notes": "Schedule information was clearly stated on the main page. Adoration time is inferred to start after the 9:00 AM Wednesday Mass. First Friday and First Saturday Masses are special additions to the regular schedule."
+    }
+  }
+]

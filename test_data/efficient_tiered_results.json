@@ -1,0 +1,53 @@
+[
+  {
+    "church": "Holy Rosary Catholic Church",
+    "url": "https://www.hrccrichmond.org/",
+    "success": true,
+    "duration": 6.71,
+    "confidence": 0.95,
+    "has_mass_times": true,
+    "has_confession_times": [
+      "Sundays 7:15 AM - 7:40 AM",
+      "Sundays 10:00 AM - 10:30 AM"
+    ],
+    "schedule_data": {
+      "mass_schedule": {
+        "sunday": [
+          "8:00 AM",
+          "11:00 AM"
+        ],
+        "monday": [],
+        "tuesday": [],
+        "wednesday": [
+          "9:00 AM"
+        ],
+        "thursday": [],
+        "friday": [
+          "5:30 PM"
+        ],
+        "saturday": [
+          "8:00 AM"
+        ],
+        "holy_days": [],
+        "notes": "First Friday Mass at 5:30 PM, First Saturday Mass at 8:00 AM"
+      },
+      "confession_schedule": {
+        "regular_times": [
+          "Sundays 7:15 AM - 7:40 AM",
+          "Sundays 10:00 AM - 10:30 AM"
+        ],
+        "by_appointment": true,
+        "notes": "Confessions available by appointment outside regular times"
+      },
+      "adoration_schedule": {
+        "regular_times": [
+          "Wednesdays 9:00 AM - 12:00 PM"
+        ],
+        "perpetual": false,
+        "notes": "Eucharistic Adoration follows Wednesday Daily Mass until noon"
+      },
+      "confidence_score": 0.95,
+      "extraction_notes": "Schedule information was clearly stated in the website content. Mass times, confession times, and adoration schedule were explicitly listed. The only special Mass times noted were for First Friday and First Saturday. No specific Holy Day Mass schedule was provided."
+    }
+  }
+]

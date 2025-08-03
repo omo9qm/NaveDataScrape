@@ -1,0 +1,301 @@
+{
+  "consolidation_date": "2025-08-02T21:45:15.521938",
+  "total_states": 49,
+  "total_churches": 19397,
+  "states": [
+    {
+      "state": "new_york",
+      "churches": 2156,
+      "file_size": 1073988,
+      "filename": "new_york_churches.json"
+    },
+    {
+      "state": "delaware",
+      "churches": 271,
+      "file_size": 134962,
+      "filename": "delaware_churches.json"
+    },
+    {
+      "state": "kansas",
+      "churches": 386,
+      "file_size": 189436,
+      "filename": "kansas_churches.json"
+    },
+    {
+      "state": "connecticut",
+      "churches": 300,
+      "file_size": 147753,
+      "filename": "connecticut_churches.json"
+    },
+    {
+      "state": "idaho",
+      "churches": 140,
+      "file_size": 70042,
+      "filename": "idaho_churches.json"
+    },
+    {
+      "state": "texas",
+      "churches": 658,
+      "file_size": 322982,
+      "filename": "texas_churches.json"
+    },
+    {
+      "state": "oklahoma",
+      "churches": 297,
+      "file_size": 145345,
+      "filename": "oklahoma_churches.json"
+    },
+    {
+      "state": "alabama",
+      "churches": 229,
+      "file_size": 112199,
+      "filename": "alabama_churches.json"
+    },
+    {
+      "state": "oregon",
+      "churches": 268,
+      "file_size": 132724,
+      "filename": "oregon_churches.json"
+    },
+    {
+      "state": "arkansas",
+      "churches": 173,
+      "file_size": 86501,
+      "filename": "arkansas_churches.json"
+    },
+    {
+      "state": "new_jersey",
+      "churches": 932,
+      "file_size": 463579,
+      "filename": "new_jersey_churches.json"
+    },
+    {
+      "state": "kentucky",
+      "churches": 546,
+      "file_size": 268275,
+      "filename": "kentucky_churches.json"
+    },
+    {
+      "state": "washington",
+      "churches": 129,
+      "file_size": 64573,
+      "filename": "washington_churches.json"
+    },
+    {
+      "state": "new_hampshire",
+      "churches": 229,
+      "file_size": 112941,
+      "filename": "new_hampshire_churches.json"
+    },
+    {
+      "state": "pennsylvania",
+      "churches": 939,
+      "file_size": 466434,
+      "filename": "pennsylvania_churches.json"
+    },
+    {
+      "state": "colorado",
+      "churches": 284,
+      "file_size": 140612,
+      "filename": "colorado_churches.json"
+    },
+    {
+      "state": "california",
+      "churches": 1091,
+      "file_size": 554534,
+      "filename": "california_churches.json"
+    },
+    {
+      "state": "missouri",
+      "churches": 39,
+      "file_size": 19544,
+      "filename": "missouri_churches.json"
+    },
+    {
+      "state": "maryland",
+      "churches": 507,
+      "file_size": 253962,
+      "filename": "maryland_churches.json"
+    },
+    {
+      "state": "illinois",
+      "churches": 800,
+      "file_size": 397753,
+      "filename": "illinois_churches.json"
+    },
+    {
+      "state": "mississippi",
+      "churches": 235,
+      "file_size": 114159,
+      "filename": "mississippi_churches.json"
+    },
+    {
+      "state": "georgia",
+      "churches": 293,
+      "file_size": 143177,
+      "filename": "georgia_churches.json"
+    },
+    {
+      "state": "north_carolina",
+      "churches": 211,
+      "file_size": 105037,
+      "filename": "north_carolina_churches.json"
+    },
+    {
+      "state": "utah",
+      "churches": 64,
+      "file_size": 30774,
+      "filename": "utah_churches.json"
+    },
+    {
+      "state": "virginia",
+      "churches": 374,
+      "file_size": 187583,
+      "filename": "virginia_churches.json"
+    },
+    {
+      "state": "iowa",
+      "churches": 401,
+      "file_size": 196605,
+      "filename": "iowa_churches.json"
+    },
+    {
+      "state": "maine",
+      "churches": 224,
+      "file_size": 110309,
+      "filename": "maine_churches.json"
+    },
+    {
+      "state": "nebraska",
+      "churches": 417,
+      "file_size": 206300,
+      "filename": "nebraska_churches.json"
+    },
+    {
+      "state": "montana",
+      "churches": 165,
+      "file_size": 80045,
+      "filename": "montana_churches.json"
+    },
+    {
+      "state": "rhode_island",
+      "churches": 280,
+      "file_size": 138055,
+      "filename": "rhode_island_churches.json"
+    },
+    {
+      "state": "michigan",
+      "churches": 677,
+      "file_size": 337439,
+      "filename": "michigan_churches.json"
+    },
+    {
+      "state": "nevada",
+      "churches": 101,
+      "file_size": 50117,
+      "filename": "nevada_churches.json"
+    },
+    {
+      "state": "north_dakota",
+      "churches": 195,
+      "file_size": 94420,
+      "filename": "north_dakota_churches.json"
+    },
+    {
+      "state": "louisiana",
+      "churches": 118,
+      "file_size": 58212,
+      "filename": "louisiana_churches.json"
+    },
+    {
+      "state": "tennessee",
+      "churches": 189,
+      "file_size": 94695,
+      "filename": "tennessee_churches.json"
+    },
+    {
+      "state": "west_virginia",
+      "churches": 315,
+      "file_size": 154079,
+      "filename": "west_virginia_churches.json"
+    },
+    {
+      "state": "ohio",
+      "churches": 78,
+      "file_size": 39140,
+      "filename": "ohio_churches.json"
+    },
+    {
+      "state": "arizona",
+      "churches": 212,
+      "file_size": 105899,
+      "filename": "arizona_churches.json"
+    },
+    {
+      "state": "wyoming",
+      "churches": 76,
+      "file_size": 37598,
+      "filename": "wyoming_churches.json"
+    },
+    {
+      "state": "massachusetts",
+      "churches": 907,
+      "file_size": 449091,
+      "filename": "massachusetts_churches.json"
+    },
+    {
+      "state": "vermont",
+      "churches": 338,
+      "file_size": 165877,
+      "filename": "vermont_churches.json"
+    },
+    {
+      "state": "new_mexico",
+      "churches": 242,
+      "file_size": 118781,
+      "filename": "new_mexico_churches.json"
+    },
+    {
+      "state": "south_carolina",
+      "churches": 280,
+      "file_size": 138506,
+      "filename": "south_carolina_churches.json"
+    },
+    {
+      "state": "wisconsin",
+      "churches": 707,
+      "file_size": 349056,
+      "filename": "wisconsin_churches.json"
+    },
+    {
+      "state": "hawaii",
+      "churches": 94,
+      "file_size": 46222,
+      "filename": "hawaii_churches.json"
+    },
+    {
+      "state": "south_dakota",
+      "churches": 208,
+      "file_size": 101143,
+      "filename": "south_dakota_churches.json"
+    },
+    {
+      "state": "minnesota",
+      "churches": 550,
+      "file_size": 271159,
+      "filename": "minnesota_churches.json"
+    },
+    {
+      "state": "indiana",
+      "churches": 468,
+      "file_size": 231102,
+      "filename": "indiana_churches.json"
+    },
+    {
+      "state": "florida",
+      "churches": 604,
+      "file_size": 300526,
+      "filename": "florida_churches.json"
+    }
+  ]
+}

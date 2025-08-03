@@ -1,0 +1,66 @@
+{
+  "search_queries": [
+    "St. Thomas Aquinas Catholic Church Charlottesville VA",
+    "St. Thomas Aquinas Charlottesville VA",
+    "St. Thomas Aquinas Parish Charlottesville VA",
+    "St. Thomas Aquinas Church Charlottesville VA",
+    "St. Thomas Aquinas Charlottesville",
+    "St. Thomas Aquinas Catholic Charlottesville",
+    "St. Thomas Aquinas University Parish Charlottesville",
+    "St. Thomas Aquinas UVA Charlottesville",
+    "Catholic Church Charlottesville VA",
+    "Roman Catholic Church Charlottesville Virginia"
+  ],
+  "all_found_churches": [
+    {
+      "name": "Holy Comforter Catholic Church",
+      "address": "208 E Jefferson St, Charlottesville, VA 22902, USA",
+      "website": "https://holycomforterparish.org/",
+      "place_id": "ChIJp9-JaSaGs4kREEQOTgAPVFQ",
+      "query_used": "Catholic Church Charlottesville VA"
+    },
+    {
+      "name": "Church of the Incarnation",
+      "address": "1465 Incarnation Dr, Charlottesville, VA 22901, USA",
+      "website": "https://www.incarnationparish.org/",
+      "place_id": "ChIJ_dcNheKHs4kRi1iDntmHQ5Y",
+      "query_used": "Catholic Church Charlottesville VA"
+    },
+    {
+      "name": "Our Lady of the Rosary",
+      "address": "1214 Crozet Ave, Crozet, VA 22932, USA",
+      "website": "https://olrcrozet.org/",
+      "place_id": "ChIJ___7L6t_s4kRsw4z4IwVPL8",
+      "query_used": "Catholic Church Charlottesville VA"
+    },
+    {
+      "name": "St George Catholic Church",
+      "address": "7240 Scottsville Rd, Scottsville, VA 24590, USA",
+      "website": "http://www.richmonddiocese.org/parish/saint-george",
+      "place_id": "ChIJDVw8-2-Zs4kRiiI3uzRaiLQ",
+      "query_used": "Catholic Church Charlottesville VA"
+    },
+    {
+      "name": "Charlottesville Catholic School",
+      "address": "1205 Pen Park Rd, Charlottesville, VA 22901, USA",
+      "website": "http://cvillecatholic.org/",
+      "place_id": "ChIJZWBjJG-Is4kR_NJ33JH_UdA",
+      "query_used": "Catholic Church Charlottesville VA"
+    },
+    {
+      "name": "St Jude's Roman Catholic Church",
+      "address": "1937 Davis Hwy, Mineral, VA 23117, USA",
+      "website": "https://louisacatholics.org/",
+      "place_id": "ChIJ74F1oPD_s4kRU5hkmE2PDYo",
+      "query_used": "Catholic Church Charlottesville VA"
+    },
+    {
+      "name": "Church of the incarnation",
+      "address": "Rio road, Charlottesville, VA 22903, USA",
+      "website": "https://incarnationparish.org/en/",
+      "place_id": "ChIJM4LWRACHs4kRdgZdm_7Pcl4",
+      "query_used": "Catholic Church Charlottesville VA"
+    }
+  ],
+  "st_thomas_found": false
+}

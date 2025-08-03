@@ -1,0 +1,31 @@
+# Catholic Church Data Scraper - Environment Variables
+# Copy this file to .env and fill in your API keys
+
+# Required API Keys
+GOOGLE_MAPS_API_KEY=your_google_maps_api_key_here
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Optional API Keys (for backup schedule extraction)
+PERPLEXITY_API_KEY=your_perplexity_api_key_here
+
+# How to get API keys:
+# 
+# Google Maps API Key:
+# 1. Go to https://console.cloud.google.com/
+# 2. Create a new project or select existing
+# 3. Enable Places API and Maps API
+# 4. Create credentials (API Key)
+# 5. Set up billing (free tier: $200/month)
+#
+# OpenAI API Key:
+# 1. Go to https://platform.openai.com/
+# 2. Sign up or log in
+# 3. Go to API Keys section
+# 4. Create new API key
+# 5. Add billing information
+#
+# Perplexity API Key (Optional):
+# 1. Go to https://www.perplexity.ai/
+# 2. Sign up for API access
+# 3. Get your API key from dashboard
+# 4. Free tier available 
